@@ -1,12 +1,14 @@
 The threaded discussion provides the following RESTful API to support development of various types of UI
 
-Authentication: 
+## Authentication
 
 Basic HTTP Auth - username, password
 
 If credentials are present and valid, the user context will be used to execute the request. If Basic HTTP Auth header is not set, the code will check for cookies user2 and auth_cookie2. If present, they will be used to determine user context. 
 
 Most GET methods do not require authentication, but take into account the user context. All POST and PUT methods require authentication.
+
+## Methods
 
 * GET http://serverURL**/api/threads** - returns the JSON list of first 51 top level thread titles. Optional parameters:
   1. **id** - max thread ID to return (inclusive)
