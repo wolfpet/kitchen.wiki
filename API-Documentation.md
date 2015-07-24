@@ -27,11 +27,11 @@ Most GET methods do not require authentication, but take into account the user c
 
 * GET http://serverURL**/api/profile**
 
-Returns user profile
+  Returns user profile
 
-Example of the data returned:
-```json
-{
+  Example of the data returned:
+  ```json
+  {
     "id": 1020,
     "name": "test",
     "new_pm": 19,
@@ -40,5 +40,5 @@ Example of the data returned:
     "ban_time": false,
     "prop_bold": false,
     "prop_tz": -5
-}
-```
+  }
+  ```
