@@ -14,4 +14,25 @@ The threaded discussion provides the following RESTful API to support developmen
   1. **mode** - supported values are "bydate" (default value), "mymessages" and "answered".
   2. **id** - max message ID to return (inclusive). default value is -1 (latest message)
   3. **count** - number of messages to return. default is 30.
- 
+
+* GET http://serverURL**/api/profile**
+
+Returns user profile, can be used for authentication. Authentication: 
+
+Basic HTTP Auth - username, password
+
+If credentials are valid, the response returns the cookies user2 and auth_cookie2. If the request has no Basic HTTP Auth info, but has the cookies, they will be used to determine user context. 
+
+Example of the data returned:
+```json
+{
+    "id": 1020,
+    "name": "test",
+    "new_pm": 19,
+    "banned": false,
+    "ban_ends": null,
+    "ban_time": false,
+    "prop_bold": false,
+    "prop_tz": -5
+}
+```
