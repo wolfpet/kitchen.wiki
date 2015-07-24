@@ -49,23 +49,23 @@ Most GET methods do not require authentication, but take into account the user c
 <html><head>
 <script src="js/jquery-1.10.2.min.js"></script>
 <script language="javascript">
-function make_basic_auth(user, password) {
-  var tok = user + ':' + pass;
-  var hash = Base64.encode(tok);
-  return "Basic " + hash;
+
+function sendRequest(username, password) {
+  $.ajax
+    ({
+      type: "GET",
+      url: "api/profile",
+      dataType: 'json',
+      async: false,
+      beforeSend: function (xhr) {
+          xhr.setRequestHeader ("Authorization", "Basic " + btoa(username + ":" + password));
+      },    
+      success: function (data){
+      alert('Thanks you, ' + data.name + '!'); 
+      }
+  });
 }
-$.ajax
-  ({
-    type: "GET",
-    url: "api/profile",
-    dataType: 'json',
-    async: false,
-    success: function (data){
-    // use returned data
-    alert('Thanks you, ' + data.name + '!'); 
-    }
-});
 </script></head>
-<body onload="javascript:make_basic_auth('test', 'test');"/><!-- replace with a real username/password -->
+<body onload="sendRequest('test', 'test');"/>
 </html>
 ```
