@@ -50,6 +50,14 @@ Most GET methods do not require authentication, but take into account the user c
 
   Dislike the message
 
+  Both methods return the new value of "likes" for the specified message by the user:
+
+```javascript
+  {
+    "value": -1
+  }
+```
+
 ## Examples
 
 ```html
