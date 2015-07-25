@@ -57,6 +57,13 @@ Most GET methods do not require authentication, but take into account the user c
     "value": -1
   }
 ```
+* **PUT** http://serverURL**/api/messages/$id/bookmark**
+
+  Bookmark the message
+
+* **DELETE** http://serverURL**/api/messages/$id/bookmark**
+
+  Remove the bookmark
 
 ## Examples
 
