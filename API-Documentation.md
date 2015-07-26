@@ -65,6 +65,27 @@ Most GET methods do not require authentication, but take into account the user c
 
   Remove the bookmark
 
+* **POST** http://serverURL**/api/threads**
+
+  Creates new thread. See below for details.
+
+* **POST** http://serverURL**/api/messages/$id/answers**
+
+  Creates a response to the specified message.
+
+* **PUT** http://serverURL**/api/messages/$id**
+
+  Updates the message
+
+  For three methods above, the request must contain JSON object with the following values:
+
+```javascript
+  {"subject":"subject goes here", "body":"this is a message body", "ticket":"some unique string to prevent duplicates", "nsfw":true}
+```
+  The last two parameters are optional
+
+  All three functions return JSON object with "id" property of an object created (thread or message) if successful, or status 400 in case of an error.
+
 ## Examples
 
 ```html
