@@ -11,3 +11,7 @@ then run the rest of the sql files.
 
 4. Then, edit settings.php - setup title for forum,
 database configurations and directory under which forum will be.
+
+Dependencies:
+
+**phalconphp** extension is required for REST API, **mbstrings** extension is required for highlighting of the differences between revisions of the messages.
