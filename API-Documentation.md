@@ -119,8 +119,7 @@ The original message ID is 00001111
 
 Here how the call is going to look like (tested with JQuery, Intel App Framework)
 
-```
-function sendReply()
+```function sendReply()
 {
    var url "http://myKitchen.com/api/messages/00001111/answers";    
     $.post
