@@ -112,3 +112,29 @@ function sendRequest(username, password) {
 <body onload="sendRequest('test', 'test');"/>
 </html>
 ```
+
+Another example for posting a reply into the thread:
+The site is at http://myKitchen.com/
+The original message ID is 00001111
+
+Here how the call is going to look like (tested with JQuery, Intel App Framework)
+
+```
+function sendReply()
+{
+   var url "http://myKitchen.com/api/messages/00001111/answers";    
+    $.post
+    (url,
+        JSON.stringify({
+            "subject":"subject goes here", 
+            "body":"this is a message body", 
+            "ticket":"blah", 
+            "nsfw":false
+        }),
+        function(data, status)
+        {
+            alert("yay! posted!");
+        }
+    );    
+}
+```
