@@ -23,7 +23,7 @@ Most GET methods do not require authentication, but take into account the user c
 * **GET** http://serverURL**/api/messages** - returns the messages that match the given criteria. Parameters:
   1. **mode** - supported values are "bydate" (default value), "mymessages" and "answered".
   2. **id** - max message ID to return (inclusive). default value is -1 (latest message)
-  3. **count** - number of messages to return. default is 30.
+  3. **count** - number of messages to return. default is 30 for "bydate" mode and 0 for "answered". the latter means "all messages since the last check" (the last message ID is stored in a cookie).
 
 * **GET** http://serverURL**/api/profile**
 
