@@ -86,6 +86,14 @@ Most GET methods do not require authentication, but take into account the user c
 
   All three functions return JSON object with "id" property of an object created (thread or message) if successful, or status 400 in case of an error.
 
+## Private mail
+
+* **GET** http://serverURL**/api/inbox** (optional parameters: count, id)
+* **GET** http://serverURL**/api/inbox/$id**
+* **GET** http://serverURL**/api/sent** (optional parameters: count, id)
+* **GET** http://serverURL**/api/sent/$id**
+* **POST** http://serverURL**/api/sent** (payload - JSON object with subjectm body, ticket and recipient fields)
+
 ## Examples
 
 ```html
