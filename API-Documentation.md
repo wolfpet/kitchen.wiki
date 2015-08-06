@@ -92,7 +92,7 @@ Most GET methods do not require authentication, but take into account the user c
 * **GET** http://serverURL**/api/inbox/$id**
 * **GET** http://serverURL**/api/sent** (optional parameters: count, id)
 * **GET** http://serverURL**/api/sent/$id**
-* **POST** http://serverURL**/api/sent** (payload - JSON object with subjectm body, ticket and recipient fields)
+* **POST** http://serverURL**/api/sent** (payload - JSON object with subject, body, ticket and recipient fields)
 
 ## Examples
 
