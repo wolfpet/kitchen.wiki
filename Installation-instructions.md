@@ -14,4 +14,6 @@ database configurations and directory under which forum will be.
 
 Dependencies:
 
-**phalconphp** extension is required for REST API, **mbstrings** extension is required for highlighting of the differences between revisions of the messages.
+**phalconphp** extension is required for REST API, **mbstring** extension is required for highlighting of the differences between revisions of the messages.
+
+To install **mbstring**, run **yum install php-mbstring** and **service httpd restart**
