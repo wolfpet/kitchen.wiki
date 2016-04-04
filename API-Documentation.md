@@ -57,6 +57,7 @@ Most GET methods do not require authentication, but take into account the user c
     "value": -1
   }
 ```
+
 * **PUT** http://serverURL**/api/messages/$id/bookmark**
 
   Bookmark the message
@@ -85,6 +86,16 @@ Most GET methods do not require authentication, but take into account the user c
   The last two parameters are optional
 
   All three functions return JSON object with "id" property of an object created (thread or message) if successful, or status 400 in case of an error.
+
+## Reactions
+
+* **GET** http://serverURL**/api/reactions**
+
+  Returns a list of labels and image URLs for configured reactions. 
+
+* **PATCH** http://serverURL**/api/messages/$id/reactions/$reaction**
+
+  Toggle a reaction. A new reaction replaces the old one. Returns current list of reactions and user ratings.
 
 ## Private mail
 
