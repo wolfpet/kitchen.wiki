@@ -17,3 +17,9 @@ Dependencies:
 **phalconphp** extension is required for REST API, **mbstring** extension is required for highlighting of the differences between revisions of the messages.
 
 To install **mbstring**, run **yum install php-mbstring** and **service httpd restart**
+
+Versions
+
+Apache 2.0 + PHP Version 5.4.16 + phalconPHP 2.0.8
+Apache 2.0 + PHP Version 5.6.30-1 +  
+
