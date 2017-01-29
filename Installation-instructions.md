@@ -18,8 +18,8 @@ Dependencies:
 
 To install **mbstring**, run **yum install php-mbstring** and **service httpd restart**
 
-Versions
+Known-To-Work Combinations
 
 Apache 2.0 + PHP Version 5.4.16 + phalconPHP 2.0.8
-Apache 2.0 + PHP Version 5.6.30-1 +  
+Apache 2.0 + PHP Version 5.6.30-1 + phalconPHP 2.0.13
 
